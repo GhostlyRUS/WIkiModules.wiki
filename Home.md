@@ -8,6 +8,6 @@
 
 [ RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches) Множество настраиваемых твиков
 
-[Burning Torches](https://www.curseforge.com/minecraft/mc-mods/burning-torches)
+[Burning Torches](https://www.curseforge.com/minecraft/mc-mods/burning-torches) Факелы сгорают
 
 
