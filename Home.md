@@ -5,3 +5,5 @@
 [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 
 [CosmicNPCs](https://www.curseforge.com/minecraft/mc-mods/cosmicnpcs)  Запись и воспроизведение действий игрока на NPC
+
+[ RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches) Множество настраиваемых твиков
