@@ -1,4 +1,4 @@
-Здесь размещается информация по модификациям:
+[Burning Torches](https://www.curseforge.com/minecraft/mc-mods/burning-torches)Здесь размещается информация по модификациям:
 
 [Supporters](https://www.curseforge.com/minecraft/mc-mods/supporters)
 
